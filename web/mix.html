@@ -357,7 +357,7 @@
         await call(ERASE, FLASH, 0, ERASE_TIMEOUT);
       }
 
-      await call(MAP);
+      // await call(MAP);
 
       log(`Writing ${total} packed bytes...`);
       const started = performance.now();
